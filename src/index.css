@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F9F9F9;
+  --sidebar-bg: #F9F9F9;
+  --surface: #F4F4F4;
+  --surface-hover: #EBEBEB;
+  
+  --user-msg-bg: #F4F4F4;
+  --ai-msg-bg: transparent;
+  
+  --input-bg: #F4F4F4;
+  --input-border: #E5E5E5;
+  
+  --send-btn-bg: #000000;
+  --send-btn-text: #FFFFFF;
+  
+  --text-primary: #0D0D0D;
+  --text-secondary: #676767;
+  --text-muted: #8E8E8E;
+
+  --accent-purple: #10A37F;
+  --border: #E5E5E5;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #FFFFFF;
+  color: #0D0D0D;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E5E5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CCCCCC;
+}
+
+/* Animations */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up-fade {
+  animation: slideUpFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+

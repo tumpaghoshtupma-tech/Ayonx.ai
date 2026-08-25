@@ -1,0 +1,6 @@
+{
+  "name": "Ayonx",
+  "description": "Ayonx: Next-generation AI assistant featuring a sleek ChatGPT-style interface, deep reasoning, image generation, voice interaction, and web grounding.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
